@@ -3,6 +3,7 @@ const games = [
   { title: "2048", path: "https://kuratadeesu.github.io/2048/" },
   { title: "オセロ", path: "https://kuratadeesu.github.io/othello/" },
   { title: "モグラ叩き", path: "https://kuratadeesu.github.io/moleGame/" },
+  { title: "チェス", path: "https://kuratadeesu.github.io/chessGame/" },
 ];
 
 // カードを自動生成
